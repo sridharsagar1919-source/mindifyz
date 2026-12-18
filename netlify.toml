@@ -1,0 +1,4 @@
+# Netlify: the site is the frontend folder itself (index.html at the top level). No build step.
+[build]
+  publish = "."
+  command = ""
